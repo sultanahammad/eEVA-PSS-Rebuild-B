@@ -1,0 +1,18 @@
+git rm --cached .DS_Store
+git rm --cached public/.DS_Store
+git rm --cached src/.DS_Store
+git rm --cached src/VISOS/.DS_Store
+node_modules/
+build/
+*.data
+*.zip
+*.mp4
+*.mp3
+.DS_Store
+public/.DS_Store
+src/.DS_Store
+public/unitywasm/
+**/.DS_Store
+**/._*
+setup_webserver_eeva.sh
+public/._unitywasm

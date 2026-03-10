@@ -1,0 +1,75 @@
+{
+  "name": "eEVA-PSS-Rebuild",
+  "version": "1.1.0",
+  "author": "Shamim Golafshan, Trinity Socoro, Jonathan Fields <jonathanfields@gmail.com>",
+  "repository": "https://github.com/Visage-Laboratory/eEVA-PSS-Rebuild",
+  "license": "MIT",
+  "homepage": "/eEVA-PSS-Rebuild",
+  "dependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "@chakra-ui/icons": "^2.1.1",
+    "@chakra-ui/react": "^2.8.2",
+    "@emotion/react": "^11.11.4",
+    "@emotion/styled": "^11.11.0",
+    "@vladmandic/face-api": "^1.7.13",
+    "craco": "^0.0.3",
+    "d3": "^7.8.5",
+    "double-metaphone": "^2.0.1",
+    "face-api.js": "^0.22.2",
+    "firebase": "^10.11.0",
+    "framer-motion": "^11.0.8",
+    "fuse.js": "7.0.0",
+    "microsoft-cognitiveservices-speech-sdk": "^1.35.0",
+    "most": "^1.9.0",
+    "ollama": "^0.5.6",
+    "openai": "^5.8.2",
+    "pitch": "^0.0.0",
+    "pitchy": "^4.1.0",
+    "pizzicato": "^0.6.4",
+    "react": "18",
+    "react-dom": "18",
+    "react-icons": "^5.2.1",
+    "react-router-dom": "^6.23.0",
+    "react-scripts": "5.0.0",
+    "react-tsparticles": "^2.9.3",
+    "react-webcam": "^7.2.0",
+    "react-youtube": "^10.1.0",
+    "styled-components": "^6.1.8",
+    "three": "^0.162.0",
+    "tsparticles": "^2.9.3",
+    "webrtc": "^1.14.1",
+    "wikipedia": "^2.1.2",
+    "wink-tokenizer": "^5.3.0"
+  },
+  "scripts": {
+    "start": "craco start",
+    "build": "craco build",
+    "test": "craco test",
+    "predeploy": "yarn build",
+    "deploy": "gh-pages -d build"
+  },
+  "devDependencies": {
+    "@craco/craco": "^7.1.0",
+    "buffer": "^5.5.0||^6.0.0",
+    "crypto-browserify": "^3.12.0",
+    "events": "^3.1.0",
+    "gh-pages": "^6.1.1",
+    "os-browserify": "^0.3.0",
+    "path-browserify": "^1.0.0",
+    "process": "^0.11.10",
+    "stream-browserify": "^3.0.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}
